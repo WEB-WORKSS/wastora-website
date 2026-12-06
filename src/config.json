@@ -11,7 +11,9 @@
   "address": "",
   "firstMarket": "Lagos, Nigeria",
 
-  "founders": [],
+  "founders": [
+    { "name": "Bello Khalil", "title": "Founder & CEO", "linkedin": "", "photo": "", "bio": "" }
+  ],
   "_foundersExample": [
     { "name": "Full Name", "title": "Founder & CEO", "linkedin": "https://www.linkedin.com/in/handle", "photo": "/assets/img/team/full-name.jpg", "bio": "One or two sentences of verified background." }
   ],

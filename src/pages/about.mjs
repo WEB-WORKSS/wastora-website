@@ -6,12 +6,13 @@ function team(c) {
   }
   return `<div class="team">${c.founders.map((f) => `
     <article class="person">
-      ${f.photo ? `<img src="${esc(f.photo)}" alt="${esc(f.name)}" width="88" height="88" loading="lazy">` : ''}
+      ${f.photo ? `<img src="${esc(f.photo)}" alt="${esc(f.name)}" width="88" height="88" loading="lazy">` : `<span class="initials" aria-hidden="true">${esc(f.name.split(/\s+/).map((w) => w[0]).slice(0, 2).join('').toUpperCase())}</span>`}
       <h3>${esc(f.name)}</h3>
       <span class="role">${esc(f.title)}</span>
       ${f.bio ? `<p>${esc(f.bio)}</p>` : ''}
       ${f.linkedin ? `<a class="arrow-link" href="${esc(f.linkedin)}" rel="noopener" target="_blank">LinkedIn profile</a>` : ''}
-    </article>`).join('')}</div>`;
+    </article>`).join('')}</div>
+  <p class="mt-2 muted">To reach the team, email <a class="text-link" href="mailto:${esc(c.email)}">${esc(c.email)}</a>.</p>`;
 }
 
 export default (c) => ({
