@@ -1,0 +1,23 @@
+{
+  "_readme": "Single source of truth for company facts. Every page, the metadata and the structured data read from here. Leave a field as an empty string (or an empty list) and the build leaves that content off the site instead of inventing it.",
+
+  "name": "Wastora",
+  "domain": "wastora.site",
+  "email": "hello@wastora.site",
+  "foundedYear": 2026,
+
+  "legalName": "",
+  "registrationCountry": "",
+  "address": "",
+  "firstMarket": "Lagos, Nigeria",
+
+  "founders": [],
+  "_foundersExample": [
+    { "name": "Full Name", "title": "Founder & CEO", "linkedin": "https://www.linkedin.com/in/handle", "photo": "/assets/img/team/full-name.jpg", "bio": "One or two sentences of verified background." }
+  ],
+
+  "companyLinkedin": "",
+
+  "formEndpoint": "",
+  "_formEndpointNote": "Optional HTTPS endpoint that accepts the contact form as JSON (for example the AWS Lambda function URL in infra/contact-form). Leave empty and the form opens a pre-filled email to the address above instead."
+}
