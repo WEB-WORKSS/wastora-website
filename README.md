@@ -30,6 +30,8 @@ Routes: `/`, `/product/`, `/how-it-works/`, `/solutions/` (anchors `#cold-rooms`
 
 **Amazon S3 + CloudFront**: upload `dist/` to a bucket; in CloudFront use a CloudFront Function to append `index.html` to directory requests, and set a custom error response for 403/404 → `/404.html` with status 404.
 
-Any static host (Netlify, Vercel, Cloudflare Pages) also works with `dist/` as the publish directory; they serve `404.html` automatically.
+**Vercel**: `vercel.json` already sets the build command (`node build.mjs`) and output directory (`dist`), so importing the repo needs no extra settings. `404.html` is served automatically.
+
+Any other static host (Netlify, Cloudflare Pages) also works with `dist/` as the publish directory; they serve `404.html` automatically.
 
 After deploying, check that `https://www.<domain>/sitemap.xml` lists every page and submit it in Google Search Console.
