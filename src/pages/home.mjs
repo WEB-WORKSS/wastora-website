@@ -1,4 +1,4 @@
-import { icon, badge, ctaBand, yes, no, part, stockMock, alertMock, reasonMock, chatLogMock, chartMock, offerMock, sensorMock } from '../lib.mjs';
+import { esc, icon, badge, ctaBand, yes, no, part, stockMock, alertMock, reasonMock, chatLogMock, chartMock, offerMock, sensorMock } from '../lib.mjs';
 import { STATS, SOURCE_NOTE } from './shared.mjs';
 
 export default (c) => ({
@@ -287,7 +287,8 @@ export default (c) => ({
       <div><dt>First market</dt><dd>${c.firstMarket}</dd></div>
       <div><dt>Stage</dt><dd>Building initial product</dd></div>
       <div><dt>Looking for</dt><dd>Pilot sites &amp; rescue buyers</dd></div>
-      <div><dt>Contact</dt><dd><a href="mailto:${c.email}">${c.email}</a></dd></div>
+      <div><dt>Contact</dt><dd><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></dd></div>
+      ${c.companyLinkedin ? `<div><dt>Company page</dt><dd><a href="${esc(c.companyLinkedin)}" rel="noopener" target="_blank">${esc(c.name)} on LinkedIn</a></dd></div>` : ''}
     </dl>
   </div>
 </section>

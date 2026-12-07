@@ -9,11 +9,11 @@ All of these are edited in `src/config.json`. Then run `node build.mjs`.
 | Item | Current value | Why it matters |
 |---|---|---|
 | **Domain** | `wastora.site` | Taken from the concept doc, where it is only an *example*. It must be a domain you own. AWS checks that it matches your application email. |
-| **Business email** | `hello@wastora.site` | Also an example from the doc. It must be a working mailbox on the same domain. It appears on every page and in the structured data. |
+| **Business email** | `bello@wastora.site` | Must be a working mailbox on the same domain. It appears on every page and in the structured data. |
 | **Founders** | Bello Khalil, Founder & CEO | Shown on `/about/#team` and in the structured data. Still missing: a **LinkedIn URL** and a **photo** (put it in `src/assets/img/team/`). Until a photo is added the card shows initials. AWS reviewers look for founders they can verify, so the LinkedIn link matters. Add any co-founders to the same list. |
 | **Legal entity name and country** | none | Shown in the footer, About page, Privacy Policy and structured data when provided. Without a country, the Terms have no governing-law clause. |
 | **Address / HQ** | none | Optional. Shown on About, Contact, the footer and the legal pages when provided. |
-| **Company LinkedIn page** | `https://www.linkedin.com/company/wastora` | Added to the footer and structured data. |
+| **Company LinkedIn page** | `https://www.linkedin.com/company/wastora` | Shown as the company page in the footer, Company facts on Home and About, Contact sidebar, and structured data. |
 
 ## 2. Decisions and checks
 
@@ -41,7 +41,7 @@ Every page and the metadata read the same values from `config.json`:
 
 - name: Wastora
 - domain: www.wastora.site
-- email: hello@wastora.site
+- email: bello@wastora.site
 - founded: 2026
 - stage: building initial product
 - first market: Lagos, Nigeria

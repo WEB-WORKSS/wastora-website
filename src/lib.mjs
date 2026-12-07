@@ -112,7 +112,7 @@ export function footer(c) {
         <p>Spoilage forecasting and rescue sales for fresh-produce cold rooms, aggregators and supermarkets. First market: ${esc(c.firstMarket)}.</p>
         <p><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p>
         ${c.address ? `<p>${esc(c.address)}</p>` : ''}
-        ${c.companyLinkedin ? `<p><a href="${esc(c.companyLinkedin)}" rel="noopener">LinkedIn</a></p>` : ''}
+        ${c.companyLinkedin ? `<p><a href="${esc(c.companyLinkedin)}" rel="noopener" target="_blank">${esc(c.name)} company page on LinkedIn</a></p>` : ''}
       </div>
       <div>
         <h2>Product</h2>
