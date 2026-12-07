@@ -13,7 +13,7 @@ All of these are edited in `src/config.json`. Then run `node build.mjs`.
 | **Founders** | Bello Khalil, Founder & CEO | Shown on `/about/#team` and in the structured data. Still missing: a **LinkedIn URL** and a **photo** (put it in `src/assets/img/team/`). Until a photo is added the card shows initials. AWS reviewers look for founders they can verify, so the LinkedIn link matters. Add any co-founders to the same list. |
 | **Legal entity name and country** | none | Shown in the footer, About page, Privacy Policy and structured data when provided. Without a country, the Terms have no governing-law clause. |
 | **Address / HQ** | none | Optional. Shown on About, Contact, the footer and the legal pages when provided. |
-| **Company LinkedIn page** | none | Optional. Added to the footer and structured data. |
+| **Company LinkedIn page** | `https://www.linkedin.com/company/wastora` | Added to the footer and structured data. |
 
 ## 2. Decisions and checks
 

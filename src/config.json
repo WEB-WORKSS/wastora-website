@@ -18,7 +18,7 @@
     { "name": "Full Name", "title": "Founder & CEO", "linkedin": "https://www.linkedin.com/in/handle", "photo": "/assets/img/team/full-name.jpg", "bio": "One or two sentences of verified background." }
   ],
 
-  "companyLinkedin": "",
+  "companyLinkedin": "https://www.linkedin.com/company/wastora",
 
   "formEndpoint": "",
   "_formEndpointNote": "Optional HTTPS endpoint that accepts the contact form as JSON (for example the AWS Lambda function URL in infra/contact-form). Leave empty and the form opens a pre-filled email to the address above instead."
