@@ -2,7 +2,7 @@ import { icon, esc, ctaBand } from '../lib.mjs';
 
 function team(c) {
   if (!c.founders.length) {
-    return `<p class="lede">${esc(c.name)} is a founder-led company at an early stage. To speak with the team about a pilot, partnership or anything else, email <a class="text-link" href="mailto:${esc(c.email)}">${esc(c.email)}</a>.</p>`;
+    return `<p class="lede">${esc(c.name)} is a founder-led company at an early stage. To speak with the team about a pilot, partnership or anything else, email <a class="text-link" href="mailto:${esc(c.email)}">${esc(c.email)}</a>.</p>${c.companyLinkedin ? `<p><a class="arrow-link" href="${esc(c.companyLinkedin)}" rel="noopener" target="_blank">${esc(c.name)} company page on LinkedIn</a></p>` : ''}`;
   }
   return `<div class="team">${c.founders.map((f) => `
     <article class="person">
@@ -12,7 +12,10 @@ function team(c) {
       ${f.bio ? `<p>${esc(f.bio)}</p>` : ''}
       ${f.linkedin ? `<a class="arrow-link" href="${esc(f.linkedin)}" rel="noopener" target="_blank">LinkedIn profile</a>` : ''}
     </article>`).join('')}</div>
-  <p class="mt-2 muted">To reach the team, email <a class="text-link" href="mailto:${esc(c.email)}">${esc(c.email)}</a>.</p>`;
+  <div class="mt-2" style="display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center">
+    ${c.companyLinkedin ? `<a class="arrow-link" href="${esc(c.companyLinkedin)}" rel="noopener" target="_blank">${esc(c.name)} company page on LinkedIn</a>` : ''}
+    <p class="muted mb-0">To reach the team, email <a class="text-link" href="mailto:${esc(c.email)}">${esc(c.email)}</a>.</p>
+  </div>`;
 }
 
 export default (c) => ({
